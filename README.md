@@ -1,4 +1,3 @@
-# IAM-Home-Lab
 iam-home-lab/
 ├── README.md
 ├── 01-entra-id-foundations/
